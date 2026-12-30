@@ -1,0 +1,6 @@
+{
+  "name": "EduCore AI",
+  "description": "AI-powered ERP for schools, colleges, and coaching centres with GPS-verified attendance, fee billing, exam results, and six role-based portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
