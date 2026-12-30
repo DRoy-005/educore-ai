@@ -1,13 +1,6 @@
 services:
   - type: web
     name: educore-ai
-    runtime: node
-    plan: free
-    buildCommand: npm install --include=dev && npm run build
-    startCommand: npm run start
-    healthCheckPath: /
-    envVars:
-      - key: NODE_VERSION
-        value: 22
-      - key: NODE_ENV
-        value: production
+    runtime: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./out
